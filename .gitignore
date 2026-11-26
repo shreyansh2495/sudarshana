@@ -1,4 +1,5 @@
 models/*
 !models/.gitkeep
 vendor/
+CONTEXT.md
 .DS_Store
